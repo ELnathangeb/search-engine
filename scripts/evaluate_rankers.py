@@ -16,6 +16,10 @@ an LLM. Workflow:
      query is judged (no `null` left), that query counts toward the P@5/P@10
      table. Queries with any `null` left are skipped and reported as
      "pending" -- this script never invents a relevance label or a score.
+
+Independently of relevance judgments, this script also benchmarks average
+query latency (no human input needed) over the same query set, with an
+LRU-cache-disabled engine so every measurement is a genuine cold lookup.
 """
 
 from __future__ import annotations
@@ -57,6 +61,28 @@ EVAL_QUERIES = [
     "context free grammar",
     "finite state automaton",
 ]
+
+
+def benchmark_query_latency(
+    index_path: Path, corpus_path: Path, queries: List[str], repeats: int = 3
+) -> Dict[str, Dict[str, float]]:
+    """Average/min/max query latency per ranker, over `repeats` cold passes
+    through `queries` (cache disabled so every measurement is genuine)."""
+    engine = SearchEngine.load(index_path, corpus_path, cache_size=0)
+    per_ranker: Dict[str, Dict[str, float]] = {}
+    for ranker in ("tfidf", "bm25"):
+        times = [
+            engine.search(query, ranker=ranker, limit=10).latency_ms
+            for _ in range(repeats)
+            for query in queries
+        ]
+        per_ranker[ranker] = {
+            "n_measurements": len(times),
+            "avg_ms": round(sum(times) / len(times), 4),
+            "min_ms": round(min(times), 4),
+            "max_ms": round(max(times), 4),
+        }
+    return per_ranker
 
 
 def generate_template(engine: SearchEngine) -> List[Dict]:
@@ -116,7 +142,19 @@ def run_evaluation(engine: SearchEngine, judged_queries: List[Dict]) -> Dict[str
     return totals
 
 
+def print_latency_table(latency_results: Dict[str, Dict[str, float]]) -> None:
+    print(f"Average query latency over {len(EVAL_QUERIES)} queries x 3 cold passes each (cache disabled):")
+    print(f"{'Ranker':<10}{'Avg (ms)':<12}{'Min (ms)':<12}{'Max (ms)':<12}")
+    for ranker in ("tfidf", "bm25"):
+        r = latency_results[ranker]
+        print(f"{ranker.upper():<10}{r['avg_ms']:<12}{r['min_ms']:<12}{r['max_ms']:<12}")
+    print()
+
+
 def main() -> None:
+    latency_results = benchmark_query_latency(INDEX_PATH, CORPUS_PATH, EVAL_QUERIES, repeats=3)
+    print_latency_table(latency_results)
+
     if not QUERIES_PATH.exists():
         print("No evaluation file found. Generating judgment template...")
         engine = SearchEngine.load(INDEX_PATH, CORPUS_PATH)
@@ -128,6 +166,10 @@ def main() -> None:
             "candidate's \"relevant\" field to true or false (based on its "
             "title/snippet/url), then re-run this script to compute "
             "Precision@5 / Precision@10 for TF-IDF vs BM25."
+        )
+        save_json(
+            {"latency_benchmark_ms": latency_results, "tfidf": None, "bm25": None},
+            REPO_ROOT / "data" / "evaluation" / "results.json",
         )
         return
 
@@ -171,6 +213,7 @@ def main() -> None:
         }
         for ranker in ("tfidf", "bm25")
     }
+    results_summary["latency_benchmark_ms"] = latency_results
     save_json(results_summary, REPO_ROOT / "data" / "evaluation" / "results.json")
 
 

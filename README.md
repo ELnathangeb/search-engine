@@ -261,20 +261,57 @@ an LLM.** The workflow:
    each query, it pools the top-10 results from *both* rankers (so whatever
    either ranker might place in its top 10 gets judged), deduplicates, and
    writes each candidate with `"relevant": null`.
-2. A person opens `data/evaluation/queries.json` and replaces each `null`
-   with `true`/`false` based on the candidate's title/snippet/url.
-3. Re-running the script computes P@5/P@10 for both rankers from those
-   labels. Any query with an unjudged (`null`) candidate in a ranker's top-k
-   is excluded from that ranker's table and reported as pending — the
-   script never fabricates a label or a score.
+2. A person judges each candidate `true`/`false` based on its
+   title/snippet/url. Either edit `data/evaluation/queries.json` directly,
+   or use the local judging UI (below) — same file, easier workflow.
+3. Re-running `evaluate_rankers.py` computes P@5/P@10 for both rankers from
+   those labels. Any query with an unjudged (`null`) candidate in a
+   ranker's top-k is excluded from that ranker's table and reported as
+   pending — the script never fabricates a label or a score.
 
-**Status in this repository: judgments are not yet filled in.** The
-template (20 queries, 10-16 pooled candidates each) has been generated at
-`data/evaluation/queries.json`. Run:
+### Local judging UI
+
 ```bash
-python scripts/evaluate_rankers.py
+python scripts/judge_relevance.py
 ```
-after filling it in to get the real P@5/P@10 comparison table.
+Opens `http://127.0.0.1:8500` (local only, no auth) and walks through the
+259 pooled candidates one at a time: query, title (linked), snippet, and
+URL, with **Relevant** / **Not Relevant** buttons (`Y`/`N` or `←`/`→` also
+work) and an **Undo** button. Every click writes straight to
+`data/evaluation/queries.json` immediately — there's no in-memory session
+to lose, so it's safe to stop anytime (`Ctrl+C` or close the tab) and
+resume later by re-running the script; it always picks up at the first
+unjudged candidate on disk.
+
+### Results
+
+All 259 pooled candidates across the 20 queries have been judged (142
+marked relevant, 117 not relevant) using the local judging UI above. These
+are real, human-judged Precision@5 / Precision@10 numbers from
+`python scripts/evaluate_rankers.py` — not projected or invented:
+
+| Ranker | P@5 | P@10 | Queries scored |
+|---|---|---|---|
+| TF-IDF | 0.570 | 0.570 | 20 / 20 |
+| BM25 | 0.600 | 0.550 | 20 / 20 |
+
+BM25 has a higher P@5 (0.600 vs. 0.570) — its term-frequency saturation and
+document-length normalization push the most on-topic short answers to the
+very top more often. TF-IDF holds its precision steadier from top-5 to
+top-10 (flat at 0.570) while BM25's drops slightly (0.600 to 0.550),
+suggesting BM25's ranking advantage here is concentrated in the highest
+few results rather than sustained across the full top-10. With 20 queries
+this is a real but small-sample comparison — see
+[Limitations](#limitations).
+
+Raw per-ranker numbers are also saved to `data/evaluation/results.json`
+alongside the [query latency benchmark](#query-latency-benchmark).
+
+To re-judge or judge a freshly regenerated template:
+```bash
+python scripts/judge_relevance.py    # judge them (UI above)
+python scripts/evaluate_rankers.py   # then compute the real P@5/P@10 table
+```
 
 ## Search result structure
 
@@ -328,6 +365,25 @@ overhead). An optional in-process LRU cache (`functools.lru_cache`,
 `SearchEngine(..., cache_size=256)`, default on) short-circuits repeated
 `(query, ranker, limit)` lookups; disable with `cache_size=0`.
 
+### Query latency benchmark
+
+`scripts/evaluate_rankers.py` also measures average query latency over the
+same 20-query set (3 cold passes each, cache disabled so every measurement
+is a genuine fresh lookup) — independent of relevance judgments, so this
+part runs and reports real numbers regardless of whether the evaluation
+labels below are filled in yet. Measured on this machine:
+
+| Ranker | Avg | Min | Max |
+|---|---|---|---|
+| TF-IDF | 2.16 ms | 0.88 ms | 5.11 ms |
+| BM25 | 2.82 ms | 1.03 ms | 7.42 ms |
+
+BM25 is consistently a bit slower than TF-IDF here because BM25's score
+computation runs its own per-term formula (with document-length
+normalization) at query time, whereas TF-IDF's most expensive step (document
+vector norms) is precomputed once when the ranker is constructed, not per
+query.
+
 ## Local setup
 
 Requires Python 3.9+.
@@ -348,19 +404,26 @@ uvicorn search_engine.api:app --reload # http://127.0.0.1:8000/docs
 ```bash
 pytest -v
 ```
-37 tests, all using a tiny deterministic 8-document fixture corpus
+64 tests, all using a tiny deterministic 8-document fixture corpus
 (`tests/conftest.py`) — no network access or pre-built real index required.
 Covers preprocessing/stemming/stopwords, index construction and positional
 postings, all three query types (including the phrase-vs-free-text
 positional distinction above), TF-IDF and BM25 ranking, sequential vs.
-parallel index equivalence, and the API's endpoints (via `TestClient`, with
-the real per-request engine swapped for the fixture engine).
+parallel index equivalence (also verified manually against the full
+2,000-document corpus, both via direct calls and via
+`python scripts/build_index.py --parallel` as a real subprocess), the
+`SearchEngine` facade (result structure, snippets, LRU cache hits/misses),
+persistence roundtrips, the evaluation harness's `precision_at_k` scoring
+logic (including the pooled-candidate edge cases), the local judging UI's
+API (judge/undo/resume), and the main API's endpoints (via `TestClient`,
+with the real per-request engine swapped for the fixture engine).
 
 ## Project structure
 
 ```
 search-engine/
 ├── README.md
+├── LICENSE
 ├── pyproject.toml
 ├── data/
 │   ├── raw/            # untouched Stack Exchange API responses
@@ -370,7 +433,8 @@ search-engine/
 │   ├── collect_corpus.py
 │   ├── build_index.py
 │   ├── benchmark_indexing.py
-│   └── evaluate_rankers.py
+│   ├── evaluate_rankers.py
+│   └── judge_relevance.py   # local UI for filling in relevance judgments
 ├── src/search_engine/
 │   ├── preprocessing.py   # TextPreprocessor
 │   ├── stopwords.py
@@ -411,8 +475,10 @@ search-engine/
   counts** on a 2,000-document corpus (see benchmark table) — shard sizes
   get small enough that `multiprocessing.Pool` overhead dominates. Larger
   corpora would likely show speedup continuing further before plateauing.
-- **Evaluation judgments were pending at the time of writing** this
-  section — see [Ranking evaluation](#ranking-evaluation).
+- **Evaluation sample size is modest**: 20 queries / 259 judged candidates
+  is enough to compare TF-IDF and BM25 directionally on this corpus, but
+  too small to treat the 0.03-0.05 P@5/P@10 gaps between them as
+  statistically robust — see [Ranking evaluation](#ranking-evaluation).
 
 ## Future improvements
 
@@ -423,3 +489,7 @@ search-engine/
 - A results-highlighting UI on top of the existing `/search` API.
 - Sharding the corpus by content type or expanding to a second Stack
   Exchange site to test cross-domain retrieval quality.
+
+## License
+
+[MIT](LICENSE)

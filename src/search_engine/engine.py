@@ -69,10 +69,10 @@ class SearchEngine:
         self._cached_search = lru_cache(maxsize=cache_size)(self._search_impl) if cache_size else None
 
     @classmethod
-    def load(cls, index_path: Path, corpus_path: Path) -> "SearchEngine":
+    def load(cls, index_path: Path, corpus_path: Path, cache_size: int = 256) -> "SearchEngine":
         index = load_index(index_path)
         corpus = load_corpus(corpus_path)
-        return cls(index, corpus)
+        return cls(index, corpus, cache_size=cache_size)
 
     def search(self, query: str, ranker: str = "bm25", limit: int = 10) -> SearchResponse:
         if ranker not in self._rankers:
