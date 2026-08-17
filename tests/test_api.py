@@ -15,6 +15,14 @@ def client(sample_engine):
         yield test_client
 
 
+def test_frontend_serves_html(client):
+    resp = client.get("/app")
+    assert resp.status_code == 200
+    assert "text/html" in resp.headers["content-type"]
+    assert "fetch(`/search" in resp.text  # calls the real /search endpoint, not separate logic
+    assert "Search" in resp.text
+
+
 def test_root(client):
     resp = client.get("/")
     assert resp.status_code == 200

@@ -350,8 +350,19 @@ uvicorn search_engine.api:app --reload
 | `GET /health` | `{"status": "ok", "index_loaded": true, "documents": 2000}` |
 | `GET /stats` | document count, vocabulary size, total tokens, avg doc length, top terms |
 | `GET /search?q=...&ranker=bm25&limit=10` | search; `q` supports `"phrase"` quoting |
+| `GET /app` | minimal browser search UI (below) |
 
 Interactive docs (Swagger UI) at `/docs`.
+
+### Web frontend
+
+`GET /app` serves a single search bar + ranker dropdown + results list. It
+is a plain HTML/JS page with **no separate search logic** — clicking
+"Search" just calls the same `GET /search` endpoint above via `fetch()`
+(same-origin, served by this same FastAPI app), and renders whatever JSON
+comes back: title (linked to the source URL), snippet, score, and a
+candidate-count/latency/ranker summary line. Open it at
+`http://127.0.0.1:8000/app` once `uvicorn` is running.
 
 ```bash
 curl "http://127.0.0.1:8000/search?q=recursion&ranker=bm25&limit=3"
