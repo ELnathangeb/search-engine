@@ -1,0 +1,22 @@
+{
+  "documents": 2000,
+  "cpu_count": 8,
+  "sequential_time_seconds": 4.92,
+  "parallel_runs": [
+    {
+      "workers": 2,
+      "time_seconds": 2.984,
+      "speedup": 1.65
+    },
+    {
+      "workers": 4,
+      "time_seconds": 1.66,
+      "speedup": 2.96
+    },
+    {
+      "workers": 7,
+      "time_seconds": 1.862,
+      "speedup": 2.64
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tfidf": {
+    "p_at_5": null,
+    "p_at_10": null,
+    "n_queries_scored": 0
+  },
+  "bm25": {
+    "p_at_5": null,
+    "p_at_10": null,
+    "n_queries_scored": 0
+  }
+}

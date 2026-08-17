@@ -1,0 +1,1915 @@
+[
+  {
+    "query": "algorithm",
+    "candidates": [
+      {
+        "doc_id": "5008",
+        "title": "Differences and relationships between randomized and nondeterministic algorithms?",
+        "url": "https://cs.stackexchange.com/questions/5008/differences-and-relationships-between-randomized-and-nondeterministic-algorithms",
+        "snippet": "Differences and relationships between randomized and nondeterministic algorithms? What differences and relationships are between randomized algorithms and nondeterministic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "86105",
+        "title": "Is there a concept for an algorithm computing a function by first finding another algorithm?",
+        "url": "https://cs.stackexchange.com/questions/86105/is-there-a-concept-for-an-algorithm-computing-a-function-by-first-finding-anothe",
+        "snippet": "Is there a concept for an algorithm computing a function by first finding another algorithm? If I ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "29475",
+        "title": "How to fool the \"try some test cases\" heuristic: Algorithms that appear correct, but are actually incorrect",
+        "url": "https://cs.stackexchange.com/questions/29475/how-to-fool-the-try-some-test-cases-heuristic-algorithms-that-appear-correct",
+        "snippet": "How to fool the \"try some test cases\" heuristic: Algorithms that appear correct, but are actually incorrect To try to ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "38386",
+        "title": "Computer Program vs. Algorithm",
+        "url": "https://cs.stackexchange.com/questions/38386/computer-program-vs-algorithm",
+        "snippet": "Computer Program vs. Algorithm It's said that a program include algorithms, however if we ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "32325",
+        "title": "Is there an algorithm that provably exists although we don't know what it is?",
+        "url": "https://cs.stackexchange.com/questions/32325/is-there-an-algorithm-that-provably-exists-although-we-dont-know-what-it-is",
+        "snippet": "Is there an algorithm that provably exists although we don't know what it is? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13669",
+        "title": "What is the difference between an algorithm, a language and a problem?",
+        "url": "https://cs.stackexchange.com/questions/13669/what-is-the-difference-between-an-algorithm-a-language-and-a-problem",
+        "snippet": "What is the difference between an algorithm, a language and a problem? It seems that on this ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "96679",
+        "title": "Cardinality of the set of algorithms",
+        "url": "https://cs.stackexchange.com/questions/96679/cardinality-of-the-set-of-algorithms",
+        "snippet": "Cardinality of the set of algorithms Someone in a discussion brought up that (he reckons) there ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "192",
+        "title": "How to come up with the runtime of algorithms?",
+        "url": "https://cs.stackexchange.com/questions/192/how-to-come-up-with-the-runtime-of-algorithms",
+        "snippet": "How to come up with the runtime of algorithms? I've not gone much deep into CS. So, please forgive ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41581",
+        "title": "What type of algorithms are faster with a quantum computer?",
+        "url": "https://cs.stackexchange.com/questions/41581/what-type-of-algorithms-are-faster-with-a-quantum-computer",
+        "snippet": "What type of algorithms are faster with a quantum computer? I am a beginning ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "54279",
+        "title": "Rigorous Books on Algorithms",
+        "url": "https://cs.stackexchange.com/questions/54279/rigorous-books-on-algorithms",
+        "snippet": "Rigorous Books on Algorithms I thoroughly enjoyed my algorithms class but I felt that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "120483",
+        "title": "Are weakly polynomial time algorithms truly polynomial?",
+        "url": "https://cs.stackexchange.com/questions/120483/are-weakly-polynomial-time-algorithms-truly-polynomial",
+        "snippet": "Are weakly polynomial time algorithms truly polynomial? I've been looking through a ton of sources ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6221",
+        "title": "Classfication of randomized algorithms",
+        "url": "https://cs.stackexchange.com/questions/6221/classfication-of-randomized-algorithms",
+        "snippet": "Classfication of randomized algorithms From Wikipedia about randomized algorithms One has to distinguish between ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "7313",
+        "title": "Can there be a perfect chess algorithm?",
+        "url": "https://cs.stackexchange.com/questions/7313/can-there-be-a-perfect-chess-algorithm",
+        "snippet": "Can there be a perfect chess algorithm? Current chess algorithms go about 1 or maybe 2 levels ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "7793",
+        "title": "Time Complexity of Genetic Algorithms",
+        "url": "https://cs.stackexchange.com/questions/7793/time-complexity-of-genetic-algorithms",
+        "snippet": "Time Complexity of Genetic Algorithms How do you determine the Time Complexity of a Genetic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "69819",
+        "title": "What does it mean by saying \"Asymptotically more efficient\"?",
+        "url": "https://cs.stackexchange.com/questions/69819/what-does-it-mean-by-saying-asymptotically-more-efficient",
+        "snippet": "... efficient\"? What does it mean when we say that an algorithm $X$ is asymptotically more efficient than $Y$ ? $X$ will ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "recursion",
+    "candidates": [
+      {
+        "doc_id": "7585",
+        "title": "Recursive and recursively enumerable language definition for a layman",
+        "url": "https://cs.stackexchange.com/questions/7585/recursive-and-recursively-enumerable-language-definition-for-a-layman",
+        "snippet": "Recursive and recursively enumerable language definition for a layman I've come ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "56867",
+        "title": "Why are loops faster than recursion?",
+        "url": "https://cs.stackexchange.com/questions/56867/why-are-loops-faster-than-recursion",
+        "snippet": "Why are loops faster than recursion? In practice I understand that any recursion can be written ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "7759",
+        "title": "Importance of recursion in computability theory",
+        "url": "https://cs.stackexchange.com/questions/7759/importance-of-recursion-in-computability-theory",
+        "snippet": "Importance of recursion in computability theory It is said that computability theory is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "51770",
+        "title": "Why are computable functions also called recursive functions?",
+        "url": "https://cs.stackexchange.com/questions/51770/why-are-computable-functions-also-called-recursive-functions",
+        "snippet": "Why are computable functions also called recursive functions? In computability theory, computable functions are also called recursive ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2057",
+        "title": "When can I use dynamic programming to reduce the time complexity of my recursive algorithm?",
+        "url": "https://cs.stackexchange.com/questions/2057/when-can-i-use-dynamic-programming-to-reduce-the-time-complexity-of-my-recursive",
+        "snippet": "... use dynamic programming to reduce the time complexity of my recursive algorithm? Dynamic programming can reduce the time needed to perform ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6230",
+        "title": "What is tail recursion?",
+        "url": "https://cs.stackexchange.com/questions/6230/what-is-tail-recursion",
+        "snippet": "What is tail recursion? I know the general concept of recursion. I came across ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1418",
+        "title": "When to use recursion?",
+        "url": "https://cs.stackexchange.com/questions/1418/when-to-use-recursion",
+        "snippet": "When to use recursion? When are some (relatively) basic (think first year college level ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "67897",
+        "title": "Iteration can replace Recursion?",
+        "url": "https://cs.stackexchange.com/questions/67897/iteration-can-replace-recursion",
+        "snippet": "Iteration can replace Recursion? I've been seeing all over stack Overflow, e.g here , ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6247",
+        "title": "Do \"inductively\" and \"recursively\" have very similar meanings?",
+        "url": "https://cs.stackexchange.com/questions/6247/do-inductively-and-recursively-have-very-similar-meanings",
+        "snippet": "Do \"inductively\" and \"recursively\" have very similar meanings? Do \"inductively\" and \"recursively\" mean very ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "56632",
+        "title": "Is there an example of a recursive language which is not context sensitive?",
+        "url": "https://cs.stackexchange.com/questions/56632/is-there-an-example-of-a-recursive-language-which-is-not-context-sensitive",
+        "snippet": "Is there an example of a recursive language which is not context sensitive? I have been looking ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1790",
+        "title": "subsets of infinite recursive sets",
+        "url": "https://cs.stackexchange.com/questions/1790/subsets-of-infinite-recursive-sets",
+        "snippet": "subsets of infinite recursive sets A recent exam question went as follows: $A$ is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "273",
+        "title": "Decidable non-context-sensitive languages",
+        "url": "https://cs.stackexchange.com/questions/273/decidable-non-context-sensitive-languages",
+        "snippet": "... and not hard to find some languages that are not recursive or even not recursively-enumerable. Between these two types are the ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "compiler",
+    "candidates": [
+      {
+        "doc_id": "50815",
+        "title": "Compiler that compiles to a Turing machine?",
+        "url": "https://cs.stackexchange.com/questions/50815/compiler-that-compiles-to-a-turing-machine",
+        "snippet": "Compiler that compiles to a Turing machine? I am interested in ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "76098",
+        "title": "What is a batch compiler?",
+        "url": "https://cs.stackexchange.com/questions/76098/what-is-a-batch-compiler",
+        "snippet": "What is a batch compiler? I have the following quotation from my compiler's course (in ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "257",
+        "title": "How is a JIT compiler different from an ordinary compiler?",
+        "url": "https://cs.stackexchange.com/questions/257/how-is-a-jit-compiler-different-from-an-ordinary-compiler",
+        "snippet": "How is a JIT compiler different from an ordinary compiler? There's been a lot of ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "16248",
+        "title": "Compile a programming language with itself",
+        "url": "https://cs.stackexchange.com/questions/16248/compile-a-programming-language-with-itself",
+        "snippet": "Compile a programming language with itself I'm a computer science student. ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "57293",
+        "title": "Do we create a programming language by writing a compiler?",
+        "url": "https://cs.stackexchange.com/questions/57293/do-we-create-a-programming-language-by-writing-a-compiler",
+        "snippet": "Do we create a programming language by writing a compiler? Say, I wanted to create my own programming language. Assuming ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13904",
+        "title": "Is there any real difference between a compiler and an assembler?",
+        "url": "https://cs.stackexchange.com/questions/13904/is-there-any-real-difference-between-a-compiler-and-an-assembler",
+        "snippet": "Is there any real difference between a compiler and an assembler? Is there any difference between the two? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13313",
+        "title": "Do fully optimizing compilers for terminating programs exist?",
+        "url": "https://cs.stackexchange.com/questions/13313/do-fully-optimizing-compilers-for-terminating-programs-exist",
+        "snippet": "Do fully optimizing compilers for terminating programs exist? In Andrew W. Appel's book, Modern ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "22435",
+        "title": "Time complexity of a compiler",
+        "url": "https://cs.stackexchange.com/questions/22435/time-complexity-of-a-compiler",
+        "snippet": "Time complexity of a compiler I am interested in the time complexity of a compiler. ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "68635",
+        "title": "Why don't compilers automatically insert deallocations?",
+        "url": "https://cs.stackexchange.com/questions/68635/why-dont-compilers-automatically-insert-deallocations",
+        "snippet": "Why don't compilers automatically insert deallocations? In languages like C, the programmer is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "29589",
+        "title": "What properties of a programming language make compilation impossible?",
+        "url": "https://cs.stackexchange.com/questions/29589/what-properties-of-a-programming-language-make-compilation-impossible",
+        "snippet": "What properties of a programming language make compilation impossible? Question: \"Certain properties of a programming language may require ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "33127",
+        "title": "Why aren't we researching more towards compile time guarantees?",
+        "url": "https://cs.stackexchange.com/questions/33127/why-arent-we-researching-more-towards-compile-time-guarantees",
+        "snippet": "Why aren't we researching more towards compile time guarantees? I love all that is compile time and ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "complexity",
+    "candidates": [
+      {
+        "doc_id": "42044",
+        "title": "Difference between time complexity and computational complexity",
+        "url": "https://cs.stackexchange.com/questions/42044/difference-between-time-complexity-and-computational-complexity",
+        "snippet": "Difference between time complexity and computational complexity For measuring the complexity of an algorithm, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "68053",
+        "title": "Time complexity of addition",
+        "url": "https://cs.stackexchange.com/questions/68053/time-complexity-of-addition",
+        "snippet": "Time complexity of addition Wikipedia lists the time complexity of addition as ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12931",
+        "title": "Complexity of taking mod",
+        "url": "https://cs.stackexchange.com/questions/12931/complexity-of-taking-mod",
+        "snippet": "Complexity of taking mod This seems like a question that should ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "56176",
+        "title": "A* graph search time-complexity",
+        "url": "https://cs.stackexchange.com/questions/56176/a-graph-search-time-complexity",
+        "snippet": "A* graph search time-complexity Some confusion about time-complexity and A*. According to A* Wiki ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "16461",
+        "title": "Memory complexity?",
+        "url": "https://cs.stackexchange.com/questions/16461/memory-complexity",
+        "snippet": "Memory complexity? I am unclear about finding the memory complexity of an ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "74494",
+        "title": "How is algorithm complexity modeled for functional languages?",
+        "url": "https://cs.stackexchange.com/questions/74494/how-is-algorithm-complexity-modeled-for-functional-languages",
+        "snippet": "How is algorithm complexity modeled for functional languages? Algorithm complexity is designed to be ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "68303",
+        "title": "Algorithms with O(sqrt(N)) SPACE complexity?",
+        "url": "https://cs.stackexchange.com/questions/68303/algorithms-with-osqrtn-space-complexity",
+        "snippet": "Algorithms with O(sqrt(N)) SPACE complexity? Are there any known algorithms for formulated problems that require ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13669",
+        "title": "What is the difference between an algorithm, a language and a problem?",
+        "url": "https://cs.stackexchange.com/questions/13669/what-is-the-difference-between-an-algorithm-a-language-and-a-problem",
+        "snippet": "... and halt on yes inputs, which defines the difference between complexity classes $\\mathsf{R}$ and $\\mathsf{RE}$ .) The relationship between languages and ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "38318",
+        "title": "Is it a problem to be a programmer with no knowledge about computational complexity?",
+        "url": "https://cs.stackexchange.com/questions/38318/is-it-a-problem-to-be-a-programmer-with-no-knowledge-about-computational-complex",
+        "snippet": "... problem to be a programmer with no knowledge about computational complexity? I've been assigned an exercise in my university. I took ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "156949",
+        "title": "Does an algorithm's space complexity include input?",
+        "url": "https://cs.stackexchange.com/questions/156949/does-an-algorithms-space-complexity-include-input",
+        "snippet": "Does an algorithm's space complexity include input? Consider the Kadane's algorithm for finding maximum subarray ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13876",
+        "title": "Complexity classes where $C^C = C$",
+        "url": "https://cs.stackexchange.com/questions/13876/complexity-classes-where-cc-c",
+        "snippet": "Complexity classes where $C^C = C$ One possible motivation for studying ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "68359",
+        "title": "Why is DFS considered to have $O(bm)$ space complexity?",
+        "url": "https://cs.stackexchange.com/questions/68359/why-is-dfs-considered-to-have-obm-space-complexity",
+        "snippet": "Why is DFS considered to have $O(bm)$ space complexity? According to these notes , DFS is considered to have ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "173393",
+        "title": "Can the Kolmogorov complexity of a substring be greater than the string?",
+        "url": "https://cs.stackexchange.com/questions/173393/can-the-kolmogorov-complexity-of-a-substring-be-greater-than-the-string",
+        "snippet": "Can the Kolmogorov complexity of a substring be greater than the string? The kolomogrov ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "machine learning",
+    "candidates": [
+      {
+        "doc_id": "13114",
+        "title": "What mathematics can be interesting for these CS areas?",
+        "url": "https://cs.stackexchange.com/questions/13114/what-mathematics-can-be-interesting-for-these-cs-areas",
+        "snippet": "... study at the moment. For the field of A.I. and machine learning, I would recommend you to explore and learn more ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "37618",
+        "title": "Who coined the term \"machine learning\"?",
+        "url": "https://cs.stackexchange.com/questions/37618/who-coined-the-term-machine-learning",
+        "snippet": "Who coined the term \"machine learning\"? I'm trying to figure out who coined the term ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "10134",
+        "title": "Machine Learning vs System Identification?",
+        "url": "https://cs.stackexchange.com/questions/10134/machine-learning-vs-system-identification",
+        "snippet": "Machine Learning vs System Identification? Could anyone explain to me the ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "164902",
+        "title": "Resources for studying the mathematical foundations of machine learning, for someone from a math/physics background",
+        "url": "https://cs.stackexchange.com/questions/164902/resources-for-studying-the-mathematical-foundations-of-machine-learning-for-som",
+        "snippet": "Resources for studying the mathematical foundations of machine learning, for someone from a math/physics background I am a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2006",
+        "title": "Machine Learning algorithms based on \"structural risk minimization\"?",
+        "url": "https://cs.stackexchange.com/questions/2006/machine-learning-algorithms-based-on-structural-risk-minimization",
+        "snippet": "Machine Learning algorithms based on \"structural risk minimization\"? Which machine learning ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "55489",
+        "title": "Theoretical machines which are more powerful than Turing machines",
+        "url": "https://cs.stackexchange.com/questions/55489/theoretical-machines-which-are-more-powerful-than-turing-machines",
+        "snippet": "Theoretical machines which are more powerful than Turing machines Are there any ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2907",
+        "title": "What exactly is the difference between supervised and unsupervised learning?",
+        "url": "https://cs.stackexchange.com/questions/2907/what-exactly-is-the-difference-between-supervised-and-unsupervised-learning",
+        "snippet": "What exactly is the difference between supervised and unsupervised learning? I am trying to understand clustering methods. What I I ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "66746",
+        "title": "Is a Turing Machine \"by definition\" the most powerful machine?",
+        "url": "https://cs.stackexchange.com/questions/66746/is-a-turing-machine-by-definition-the-most-powerful-machine",
+        "snippet": "Is a Turing Machine \"by definition\" the most powerful machine? I agree that a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "128980",
+        "title": "Why are mathematical proofs so hard?",
+        "url": "https://cs.stackexchange.com/questions/128980/why-are-mathematical-proofs-so-hard",
+        "snippet": "... an electrical engineer and trying to make a transition into machine learning. I read in multiple articles that I have to ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "4793",
+        "title": "Start learning about Theory of Distributed Systems?",
+        "url": "https://cs.stackexchange.com/questions/4793/start-learning-about-theory-of-distributed-systems",
+        "snippet": "Start learning about Theory of Distributed Systems? What's the best way that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13937",
+        "title": "Which machine learning algorithms can be used for time series forecasts?",
+        "url": "https://cs.stackexchange.com/questions/13937/which-machine-learning-algorithms-can-be-used-for-time-series-forecasts",
+        "snippet": "Which machine learning algorithms can be used for time series forecasts? Currently ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1117",
+        "title": "Machine learning algorithm to play Connect Four",
+        "url": "https://cs.stackexchange.com/questions/1117/machine-learning-algorithm-to-play-connect-four",
+        "snippet": "Machine learning algorithm to play Connect Four I'm currently reading about ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "51554",
+        "title": "Why is overfitting bad?",
+        "url": "https://cs.stackexchange.com/questions/51554/why-is-overfitting-bad",
+        "snippet": "... studied this lots, and they say overfitting the actions in machine learning is bad, yet our neurons do become very strong ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "21986",
+        "title": "What is the relation between correlation and causation in machine learning?",
+        "url": "https://cs.stackexchange.com/questions/21986/what-is-the-relation-between-correlation-and-causation-in-machine-learning",
+        "snippet": "What is the relation between correlation and causation in machine learning? It is a well-known fact that \"Correlation doesn't equal ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2508",
+        "title": "Could an artificial neural network algorithm be expressed in terms of map-reduce operations?",
+        "url": "https://cs.stackexchange.com/questions/2508/could-an-artificial-neural-network-algorithm-be-expressed-in-terms-of-map-reduce",
+        "snippet": "... grid like a single entity (in terms of input/output and machine learning characteristics.) I would be curious even in this case ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "quicksort algorithm",
+    "candidates": [
+      {
+        "doc_id": "3",
+        "title": "Why is quicksort better than other sorting algorithms in practice?",
+        "url": "https://cs.stackexchange.com/questions/3/why-is-quicksort-better-than-other-sorting-algorithms-in-practice",
+        "snippet": "Why is quicksort better than other sorting algorithms in practice? In a standard ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1367",
+        "title": "Quicksort explained to kids",
+        "url": "https://cs.stackexchange.com/questions/1367/quicksort-explained-to-kids",
+        "snippet": "Quicksort explained to kids Last year, I was reading a fantastic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "7582",
+        "title": "What is the advantage of Randomized Quicksort?",
+        "url": "https://cs.stackexchange.com/questions/7582/what-is-the-advantage-of-randomized-quicksort",
+        "snippet": "What is the advantage of Randomized Quicksort? In their book Randomized Algorithms , Motwani and Raghavan open ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "31928",
+        "title": "Solving recurrence relation with two recursive calls",
+        "url": "https://cs.stackexchange.com/questions/31928/solving-recurrence-relation-with-two-recursive-calls",
+        "snippet": "... two recursive calls I'm studying the worst case runtime of quicksort under the condition that it will never do a very ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12223",
+        "title": "Practical Applications of Radix Sort",
+        "url": "https://cs.stackexchange.com/questions/12223/practical-applications-of-radix-sort",
+        "snippet": "... convert back to your original base for an overall $\\Theta(nk)$ algorithm. However, I've read that in practice radix sort is typically ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "24446",
+        "title": "Why does introsort use heapsort rather than mergesort?",
+        "url": "https://cs.stackexchange.com/questions/24446/why-does-introsort-use-heapsort-rather-than-mergesort",
+        "snippet": "... why heapsort is used rather than mergesort (or other $O(n\\log(n))$ algorithms for that matter). Introsort is a hybrid sorting algorithm that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6230",
+        "title": "What is tail recursion?",
+        "url": "https://cs.stackexchange.com/questions/6230/what-is-tail-recursion",
+        "snippet": "... came across the concept of tail recursion while studying the quicksort algorithm. In this video of quick sort algorithm from MIT ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "35994",
+        "title": "Why does Randomized Quicksort have O(n log n) worst-case runtime cost",
+        "url": "https://cs.stackexchange.com/questions/35994/why-does-randomized-quicksort-have-on-log-n-worst-case-runtime-cost",
+        "snippet": "Why does Randomized Quicksort have O(n log n) worst-case runtime cost Randomized Quick Sort ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2569",
+        "title": "Worst case $O(n \\ln n)$ in place stable sort?",
+        "url": "https://cs.stackexchange.com/questions/2569/worst-case-on-ln-n-in-place-stable-sort",
+        "snippet": "... a worst case $O(n \\ln n)$ in place stable sorting algorithm. Does anyone know of any good resources? Just a reminder, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "3523",
+        "title": "Explaining the relevance of asymptotic complexity of algorithms to practice of designing algorithms",
+        "url": "https://cs.stackexchange.com/questions/3523/explaining-the-relevance-of-asymptotic-complexity-of-algorithms-to-practice-of-d",
+        "snippet": "Explaining the relevance of asymptotic complexity of algorithms to practice of designing algorithms In algorithms and complexity we ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "dynamic programming",
+    "candidates": [
+      {
+        "doc_id": "2057",
+        "title": "When can I use dynamic programming to reduce the time complexity of my recursive algorithm?",
+        "url": "https://cs.stackexchange.com/questions/2057/when-can-i-use-dynamic-programming-to-reduce-the-time-complexity-of-my-recursive",
+        "snippet": "When can I use dynamic programming to reduce the time complexity of my recursive algorithm? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "47216",
+        "title": "What is dynamic programming about?",
+        "url": "https://cs.stackexchange.com/questions/47216/what-is-dynamic-programming-about",
+        "snippet": "What is dynamic programming about? Sorry in advance if this question sounds dumb... ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "17871",
+        "title": "What is \"dynamic\" about dynamic programming?",
+        "url": "https://cs.stackexchange.com/questions/17871/what-is-dynamic-about-dynamic-programming",
+        "snippet": "What is \"dynamic\" about dynamic programming? One of my seniors had a job ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "645",
+        "title": "Deciding on Sub-Problems for Dynamic Programming",
+        "url": "https://cs.stackexchange.com/questions/645/deciding-on-sub-problems-for-dynamic-programming",
+        "snippet": "Deciding on Sub-Problems for Dynamic Programming I have used the technique of dynamic programming multiple ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "23599",
+        "title": "How is Dynamic programming different from Brute force",
+        "url": "https://cs.stackexchange.com/questions/23599/how-is-dynamic-programming-different-from-brute-force",
+        "snippet": "How is Dynamic programming different from Brute force I was reading up on ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "60272",
+        "title": "Why hasn't functional programming researched dynamic trees?",
+        "url": "https://cs.stackexchange.com/questions/60272/why-hasnt-functional-programming-researched-dynamic-trees",
+        "snippet": "Why hasn't functional programming researched dynamic trees? Dynamic trees play an important role in ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1521",
+        "title": "How to approach Dynamic graph related problems",
+        "url": "https://cs.stackexchange.com/questions/1521/how-to-approach-dynamic-graph-related-problems",
+        "snippet": "How to approach Dynamic graph related problems I asked this question at generic stackoverflow ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "909",
+        "title": "Knapsack problem -- NP-complete despite dynamic programming solution?",
+        "url": "https://cs.stackexchange.com/questions/909/knapsack-problem-np-complete-despite-dynamic-programming-solution",
+        "snippet": "Knapsack problem -- NP-complete despite dynamic programming solution? Knapsack problems are easily solved by dynamic programming. ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "196",
+        "title": "A Case Distinction on Dynamic Programming: Example Needed!",
+        "url": "https://cs.stackexchange.com/questions/196/a-case-distinction-on-dynamic-programming-example-needed",
+        "snippet": "A Case Distinction on Dynamic Programming: Example Needed! I have been working on dynamic programming ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "99513",
+        "title": "Dynamic Programming vs Memoization",
+        "url": "https://cs.stackexchange.com/questions/99513/dynamic-programming-vs-memoization",
+        "snippet": "Dynamic Programming vs Memoization I am having trouble to understand dynamic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52763",
+        "title": "Why is the dynamic programming algorithm of the knapsack problem not polynomial?",
+        "url": "https://cs.stackexchange.com/questions/52763/why-is-the-dynamic-programming-algorithm-of-the-knapsack-problem-not-polynomial",
+        "snippet": "Why is the dynamic programming algorithm of the knapsack problem not polynomial? The dynamic ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "graph coloring problem",
+    "candidates": [
+      {
+        "doc_id": "51355",
+        "title": "How to prove that 3-coloring is decidable?",
+        "url": "https://cs.stackexchange.com/questions/51355/how-to-prove-that-3-coloring-is-decidable",
+        "snippet": "How to prove that 3-coloring is decidable? In order to prove that 3-coloring is decidable, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "45731",
+        "title": "Minimum edge deletion partitioning of a planar graph",
+        "url": "https://cs.stackexchange.com/questions/45731/minimum-edge-deletion-partitioning-of-a-planar-graph",
+        "snippet": "Minimum edge deletion partitioning of a planar graph I'm interested in the time complexity of the following problem: ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1399",
+        "title": "Distribute objects in a cube so that they have maximum distance between each other",
+        "url": "https://cs.stackexchange.com/questions/1399/distribute-objects-in-a-cube-so-that-they-have-maximum-distance-between-each-oth",
+        "snippet": "... maximum distance between each other I'm trying to use a color camera to track multiple objects in space. Each object will ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "117141",
+        "title": "NP-hard problems but only for n≥3",
+        "url": "https://cs.stackexchange.com/questions/117141/np-hard-problems-but-only-for-n%e2%89%a53",
+        "snippet": "NP-hard problems but only for n≥3 2-SAT is in P; 3-SAT is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "121710",
+        "title": "Assuming P = NP, how would one solve the graph coloring problem in polynomial time?",
+        "url": "https://cs.stackexchange.com/questions/121710/assuming-p-np-how-would-one-solve-the-graph-coloring-problem-in-polynomial-ti",
+        "snippet": "Assuming P = NP, how would one solve the graph coloring problem in polynomial time? Assuming we have $\\sf P ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "145083",
+        "title": "Optimal stacking of bricks",
+        "url": "https://cs.stackexchange.com/questions/145083/optimal-stacking-of-bricks",
+        "snippet": "... evaluation of all possible permutations is not conceivable. Consider a graph whose vertices are the intervals, and whose edges correspond to ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "127611",
+        "title": "Is the two-color leapfrog problem in P?",
+        "url": "https://cs.stackexchange.com/questions/127611/is-the-two-color-leapfrog-problem-in-p",
+        "snippet": "Is the two-color leapfrog problem in P? My question is whether a specific ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2157",
+        "title": "NP-Completeness of a Graph Coloring Problem",
+        "url": "https://cs.stackexchange.com/questions/2157/np-completeness-of-a-graph-coloring-problem",
+        "snippet": "NP-Completeness of a Graph Coloring Problem Alternative Formulation I came up with an alternative ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "25847",
+        "title": "Research in Graph Theory versus Graph Algorithms",
+        "url": "https://cs.stackexchange.com/questions/25847/research-in-graph-theory-versus-graph-algorithms",
+        "snippet": "Research in Graph Theory versus Graph Algorithms I have a very generic question ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "14354",
+        "title": "Simple graph canonization algorithm",
+        "url": "https://cs.stackexchange.com/questions/14354/simple-graph-canonization-algorithm",
+        "snippet": "Simple graph canonization algorithm I'm looking for an algorithm that provides a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12560",
+        "title": "Use minimum number of swaps so each bin contains balls of the same color",
+        "url": "https://cs.stackexchange.com/questions/12560/use-minimum-number-of-swaps-so-each-bin-contains-balls-of-the-same-color",
+        "snippet": "... of swaps so each bin contains balls of the same color There are $n$ bins, the $i$th bin contain $a_i$ balls. ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9863",
+        "title": "Showing that minimal vertex deletion to a bipartite graph is NP-complete",
+        "url": "https://cs.stackexchange.com/questions/9863/showing-that-minimal-vertex-deletion-to-a-bipartite-graph-is-np-complete",
+        "snippet": "Showing that minimal vertex deletion to a bipartite graph is NP-complete Consider the following problem whose input instance is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "126198",
+        "title": "What are some real world applications of graphs?",
+        "url": "https://cs.stackexchange.com/questions/126198/what-are-some-real-world-applications-of-graphs",
+        "snippet": "What are some real world applications of graphs? Can you give some real world examples of what graphs ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "hash table collision",
+    "candidates": [
+      {
+        "doc_id": "249",
+        "title": "(When) is hash table lookup O(1)?",
+        "url": "https://cs.stackexchange.com/questions/249/when-is-hash-table-lookup-o1",
+        "snippet": "(When) is hash table lookup O(1)? It is often said that hash table ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "39862",
+        "title": "How are hash table's values stored physically in memory?",
+        "url": "https://cs.stackexchange.com/questions/39862/how-are-hash-tables-values-stored-physically-in-memory",
+        "snippet": "How are hash table's values stored physically in memory? Question: How are hash ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "69422",
+        "title": "Two-way Hash Functions",
+        "url": "https://cs.stackexchange.com/questions/69422/two-way-hash-functions",
+        "snippet": "Two-way Hash Functions While I'm aware most (good) hash functions are one-way ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "477",
+        "title": "For what kind of data are hash table operations O(1)?",
+        "url": "https://cs.stackexchange.com/questions/477/for-what-kind-of-data-are-hash-table-operations-o1",
+        "snippet": "For what kind of data are hash table operations O(1)? From the answers to (When) is hash ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "163246",
+        "title": "Are there associative cryptographic / collision resistant hashes?",
+        "url": "https://cs.stackexchange.com/questions/163246/are-there-associative-cryptographic-collision-resistant-hashes",
+        "snippet": "Are there associative cryptographic / collision resistant hashes? Git uses SHA hashing as a content address ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52488",
+        "title": "Why is a (collision-less) hashtable lookup really O(1)?",
+        "url": "https://cs.stackexchange.com/questions/52488/why-is-a-collision-less-hashtable-lookup-really-o1",
+        "snippet": "Why is a (collision-less) hashtable lookup really O(1)? Disclaimer: I know there are similar ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "37476",
+        "title": "What are the advantages of cuckoo hashing over dynamic perfect hashing?",
+        "url": "https://cs.stackexchange.com/questions/37476/what-are-the-advantages-of-cuckoo-hashing-over-dynamic-perfect-hashing",
+        "snippet": "What are the advantages of cuckoo hashing over dynamic perfect hashing? Dynamic perfect hash tables and cuckoo ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "55471",
+        "title": "What exactly (and precisely) is \"hash?\"",
+        "url": "https://cs.stackexchange.com/questions/55471/what-exactly-and-precisely-is-hash",
+        "snippet": "What exactly (and precisely) is \"hash?\" I have heard the word \"hash\" being used in different ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19020",
+        "title": "Why should one not use a 2^p size hash table when using the division method as a hash function?",
+        "url": "https://cs.stackexchange.com/questions/19020/why-should-one-not-use-a-2p-size-hash-table-when-using-the-division-method-as-a",
+        "snippet": "Why should one not use a 2^p size hash table when using the division method as a hash function? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "161264",
+        "title": "Do passwords need a max length?",
+        "url": "https://cs.stackexchange.com/questions/161264/do-passwords-need-a-max-length",
+        "snippet": "... a max length? I understand that password storage generally uses hashing for security due to it being irreversible and that the ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "11029",
+        "title": "Why is it best to use a prime number as a mod in a hashing function?",
+        "url": "https://cs.stackexchange.com/questions/11029/why-is-it-best-to-use-a-prime-number-as-a-mod-in-a-hashing-function",
+        "snippet": "... to use a prime number as a mod in a hashing function? If I have a list of key values from ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "regular expression",
+    "candidates": [
+      {
+        "doc_id": "57946",
+        "title": "Why are regular expressions defined with union, concatenation and star operations?",
+        "url": "https://cs.stackexchange.com/questions/57946/why-are-regular-expressions-defined-with-union-concatenation-and-star-operation",
+        "snippet": "Why are regular expressions defined with union, concatenation and star operations? A regular ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9829",
+        "title": "Is $A$ regular if $A^{2}$ is regular?",
+        "url": "https://cs.stackexchange.com/questions/9829/is-a-regular-if-a2-is-regular",
+        "snippet": "Is $A$ regular if $A^{2}$ is regular? If $A^2$ is regular, does it ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "150895",
+        "title": "Proving Equivalence of Two Regular Expressions",
+        "url": "https://cs.stackexchange.com/questions/150895/proving-equivalence-of-two-regular-expressions",
+        "snippet": "Proving Equivalence of Two Regular Expressions Consider the regular expressions $(1+01)^*(0+\\epsilon)$ $(1^*011^*)^*(0+\\epsilon) + 1^*(0+\\epsilon)$ , ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "47835",
+        "title": "Can a regular expression be infinite?",
+        "url": "https://cs.stackexchange.com/questions/47835/can-a-regular-expression-be-infinite",
+        "snippet": "Can a regular expression be infinite? I know that languages which can be ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "45755",
+        "title": "Difference between regular expression and grammar in automata",
+        "url": "https://cs.stackexchange.com/questions/45755/difference-between-regular-expression-and-grammar-in-automata",
+        "snippet": "Difference between regular expression and grammar in automata I am new to automata, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52556",
+        "title": "Regular languages that can't be expressed with only 2 regex operations",
+        "url": "https://cs.stackexchange.com/questions/52556/regular-languages-that-cant-be-expressed-with-only-2-regex-operations",
+        "snippet": "Regular languages that can't be expressed with only 2 regex operations ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "689",
+        "title": "How to convert an NFA with overlapping cycles into a regular expression?",
+        "url": "https://cs.stackexchange.com/questions/689/how-to-convert-an-nfa-with-overlapping-cycles-into-a-regular-expression",
+        "snippet": "How to convert an NFA with overlapping cycles into a regular expression? If I understand correctly, NFA have the same expressive ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1031",
+        "title": "How to prove that a language is not regular?",
+        "url": "https://cs.stackexchange.com/questions/1031/how-to-prove-that-a-language-is-not-regular",
+        "snippet": "How to prove that a language is not regular? We learned about the class of regular languages $\\mathrm{REG}$. It ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "64372",
+        "title": "Regular expressions with backreferences over unary alphabet",
+        "url": "https://cs.stackexchange.com/questions/64372/regular-expressions-with-backreferences-over-unary-alphabet",
+        "snippet": "Regular expressions with backreferences over unary alphabet Setting: regular expressions with ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2016",
+        "title": "How to convert finite automata to regular expressions?",
+        "url": "https://cs.stackexchange.com/questions/2016/how-to-convert-finite-automata-to-regular-expressions",
+        "snippet": "How to convert finite automata to regular expressions? Converting regular expressions into (minimal) NFA that accept the ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "46836",
+        "title": "For every 'evil' regex, does there exist a non-evil alternative, or is the devil in the grammar?",
+        "url": "https://cs.stackexchange.com/questions/46836/for-every-evil-regex-does-there-exist-a-non-evil-alternative-or-is-the-devil",
+        "snippet": "... grammar? Apparently, ReDos attacks exploit characteristics of some (otherwise useful) regular expressions ... essentially causing an explosion of possible paths through ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "38451",
+        "title": "When is a regexp not a Regular Expression?",
+        "url": "https://cs.stackexchange.com/questions/38451/when-is-a-regexp-not-a-regular-expression",
+        "snippet": "When is a regexp not a Regular Expression? Since I'm studying for my formal languages college course, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2557",
+        "title": "How to simulate backreferences, lookaheads, and lookbehinds in finite state automata?",
+        "url": "https://cs.stackexchange.com/questions/2557/how-to-simulate-backreferences-lookaheads-and-lookbehinds-in-finite-state-auto",
+        "snippet": "... and lookbehinds in finite state automata? I created a simple regular expression lexer and parser to take a regular expression and ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "binary search tree",
+    "candidates": [
+      {
+        "doc_id": "368",
+        "title": "Counting binary trees",
+        "url": "https://cs.stackexchange.com/questions/368/counting-binary-trees",
+        "snippet": "Counting binary trees (I'm a student with some mathematical background and I'd ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "29755",
+        "title": "Why is binary search faster than ternary search?",
+        "url": "https://cs.stackexchange.com/questions/29755/why-is-binary-search-faster-than-ternary-search",
+        "snippet": "Why is binary search faster than ternary search? Searching an array of $N$ ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "32397",
+        "title": "Is there a difference between perfect, full and complete tree?",
+        "url": "https://cs.stackexchange.com/questions/32397/is-there-a-difference-between-perfect-full-and-complete-tree",
+        "snippet": "Is there a difference between perfect, full and complete tree? Is there a difference between perfect, full and complete tree? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1739",
+        "title": "Hashing using search trees instead of lists",
+        "url": "https://cs.stackexchange.com/questions/1739/hashing-using-search-trees-instead-of-lists",
+        "snippet": "Hashing using search trees instead of lists I am struggling with hashing and ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "59720",
+        "title": "Can this algorithm still be considered a Binary Search algorithm?",
+        "url": "https://cs.stackexchange.com/questions/59720/can-this-algorithm-still-be-considered-a-binary-search-algorithm",
+        "snippet": "Can this algorithm still be considered a Binary Search algorithm? While doing the second code kata (which asks ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6277",
+        "title": "Why is the minimum height of a binary tree $\\log_2(n+1) - 1$?",
+        "url": "https://cs.stackexchange.com/questions/6277/why-is-the-minimum-height-of-a-binary-tree-log-2n1-1",
+        "snippet": "Why is the minimum height of a binary tree $\\log_2(n+1) - 1$? In my Java class, we are ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "74163",
+        "title": "What is \"rank\" in a binary search tree and how can it be useful?",
+        "url": "https://cs.stackexchange.com/questions/74163/what-is-rank-in-a-binary-search-tree-and-how-can-it-be-useful",
+        "snippet": "What is \"rank\" in a binary search tree and how can it be useful? I am ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6342",
+        "title": "Proof that a randomly built binary search tree has logarithmic height",
+        "url": "https://cs.stackexchange.com/questions/6342/proof-that-a-randomly-built-binary-search-tree-has-logarithmic-height",
+        "snippet": "Proof that a randomly built binary search tree has logarithmic height How do you prove that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "3515",
+        "title": "Two definitions of balanced binary trees",
+        "url": "https://cs.stackexchange.com/questions/3515/two-definitions-of-balanced-binary-trees",
+        "snippet": "Two definitions of balanced binary trees I have seen two definitions of balanced binary trees, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "10990",
+        "title": "Colour a binary tree to be a red-black tree",
+        "url": "https://cs.stackexchange.com/questions/10990/colour-a-binary-tree-to-be-a-red-black-tree",
+        "snippet": "Colour a binary tree to be a red-black tree A common interview question ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "105",
+        "title": "Algorithm to test whether a binary tree is a search tree and count complete branches",
+        "url": "https://cs.stackexchange.com/questions/105/algorithm-to-test-whether-a-binary-tree-is-a-search-tree-and-count-complete-bran",
+        "snippet": "Algorithm to test whether a binary tree is a search tree and count complete branches I ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "270",
+        "title": "Hash tables versus binary trees",
+        "url": "https://cs.stackexchange.com/questions/270/hash-tables-versus-binary-trees",
+        "snippet": "Hash tables versus binary trees When implementing a dictionary ('I want to look up ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19518",
+        "title": "Which data structure to use for accessing min/max in constant-time?",
+        "url": "https://cs.stackexchange.com/questions/19518/which-data-structure-to-use-for-accessing-min-max-in-constant-time",
+        "snippet": "... allows insertion and deletion in time $\\Theta(\\log n)$ are balanced binary search trees . Their memory overhead is reasonable (in case ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41616",
+        "title": "How do garbage collectors avoid stack overflow?",
+        "url": "https://cs.stackexchange.com/questions/41616/how-do-garbage-collectors-avoid-stack-overflow",
+        "snippet": "... weather they are traversing a linked list or a balanced tree or whatever. They also can't use up too much memory ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "59453",
+        "title": "Why is b-tree search O(log n)?",
+        "url": "https://cs.stackexchange.com/questions/59453/why-is-b-tree-search-olog-n",
+        "snippet": "Why is b-tree search O(log n)? B-tree is a data structure, which looks ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "342",
+        "title": "Not all Red-Black trees are balanced?",
+        "url": "https://cs.stackexchange.com/questions/342/not-all-red-black-trees-are-balanced",
+        "snippet": "Not all Red-Black trees are balanced? Intuitively, \"balanced trees\" should be trees where left ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "NP complete problem",
+    "candidates": [
+      {
+        "doc_id": "3226",
+        "title": "How are all NP Complete problems similar?",
+        "url": "https://cs.stackexchange.com/questions/3226/how-are-all-np-complete-problems-similar",
+        "snippet": "How are all NP Complete problems similar? I'm reading few proofs which prove a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6588",
+        "title": "Reducing the integer factorization problem to an NP-Complete problem",
+        "url": "https://cs.stackexchange.com/questions/6588/reducing-the-integer-factorization-problem-to-an-np-complete-problem",
+        "snippet": "Reducing the integer factorization problem to an NP-Complete problem I'm struggling to understand the relationship ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9063",
+        "title": "NP-Hard problems that are not in NP but decidable",
+        "url": "https://cs.stackexchange.com/questions/9063/np-hard-problems-that-are-not-in-np-but-decidable",
+        "snippet": "NP-Hard problems that are not in NP but decidable I'm wondering ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12812",
+        "title": "How to prove a problem is NOT NP-Complete?",
+        "url": "https://cs.stackexchange.com/questions/12812/how-to-prove-a-problem-is-not-np-complete",
+        "snippet": "How to prove a problem is NOT NP-Complete? Is there any general technique for proving ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "43159",
+        "title": "Why is the class NP-Complete important compared to NP-hard?",
+        "url": "https://cs.stackexchange.com/questions/43159/why-is-the-class-np-complete-important-compared-to-np-hard",
+        "snippet": "Why is the class NP-Complete important compared to NP-hard? I'm studying computational complexity and I ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1526",
+        "title": "All NP problems reduce to NP-complete problems: so how can NP problems not be NP-complete?",
+        "url": "https://cs.stackexchange.com/questions/1526/all-np-problems-reduce-to-np-complete-problems-so-how-can-np-problems-not-be-np",
+        "snippet": "All NP problems reduce to NP-complete problems: so how can NP problems ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "11009",
+        "title": "Do any decision problems exist outside NP and NP-Hard?",
+        "url": "https://cs.stackexchange.com/questions/11009/do-any-decision-problems-exist-outside-np-and-np-hard",
+        "snippet": "Do any decision problems exist outside NP and NP-Hard? This question asks about NP-hard ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "45532",
+        "title": "Are NP-complete sets formed from two other sets only if at least one is NP-hard?",
+        "url": "https://cs.stackexchange.com/questions/45532/are-np-complete-sets-formed-from-two-other-sets-only-if-at-least-one-is-np-hard",
+        "snippet": "Are NP-complete sets formed from two other sets only if at least ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1859",
+        "title": "Rule of thumb to know if a problem could be NP-complete",
+        "url": "https://cs.stackexchange.com/questions/1859/rule-of-thumb-to-know-if-a-problem-could-be-np-complete",
+        "snippet": "Rule of thumb to know if a problem could be NP-complete This question was inspired by a comment ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "56783",
+        "title": "Can any finite problem be in NP-Complete?",
+        "url": "https://cs.stackexchange.com/questions/56783/can-any-finite-problem-be-in-np-complete",
+        "snippet": "Can any finite problem be in NP-Complete? My lecturer made the statement Any finite ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "16371",
+        "title": "Does coNP-completeness imply NP-hardness?",
+        "url": "https://cs.stackexchange.com/questions/16371/does-conp-completeness-imply-np-hardness",
+        "snippet": "Does coNP-completeness imply NP-hardness? Does coNP-completeness imply NP-hardness? In particular, I have ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "1810",
+        "title": "Are there NP problems, not in P and not NP Complete?",
+        "url": "https://cs.stackexchange.com/questions/1810/are-there-np-problems-not-in-p-and-not-np-complete",
+        "snippet": "Are there NP problems, not in P and not NP Complete? Are there ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "43723",
+        "title": "What is practical difference between NP and PSPACE-complete?",
+        "url": "https://cs.stackexchange.com/questions/43723/what-is-practical-difference-between-np-and-pspace-complete",
+        "snippet": "What is practical difference between NP and PSPACE-complete? Here's something that has puzzled me lately, and ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19069",
+        "title": "Graph problem known to be $NP$-complete only under Cook reduction",
+        "url": "https://cs.stackexchange.com/questions/19069/graph-problem-known-to-be-np-complete-only-under-cook-reduction",
+        "snippet": "Graph problem known to be $NP$-complete only under Cook reduction The theory ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "27839",
+        "title": "NP-complete problems not \"obviously\" in NP",
+        "url": "https://cs.stackexchange.com/questions/27839/np-complete-problems-not-obviously-in-np",
+        "snippet": "NP-complete problems not \"obviously\" in NP It occurred to many that ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "turing machine",
+    "candidates": [
+      {
+        "doc_id": "71473",
+        "title": "What does being Turing complete mean?",
+        "url": "https://cs.stackexchange.com/questions/71473/what-does-being-turing-complete-mean",
+        "snippet": "What does being Turing complete mean? I see that most definitions of what it ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "160160",
+        "title": "Does the Turing test have anything to do with Turing completeness or Turing machines?",
+        "url": "https://cs.stackexchange.com/questions/160160/does-the-turing-test-have-anything-to-do-with-turing-completeness-or-turing-mach",
+        "snippet": "Does the Turing test have anything to do with Turing completeness or Turing ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "55489",
+        "title": "Theoretical machines which are more powerful than Turing machines",
+        "url": "https://cs.stackexchange.com/questions/55489/theoretical-machines-which-are-more-powerful-than-turing-machines",
+        "snippet": "Theoretical machines which are more powerful than Turing machines Are there any ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "66746",
+        "title": "Is a Turing Machine \"by definition\" the most powerful machine?",
+        "url": "https://cs.stackexchange.com/questions/66746/is-a-turing-machine-by-definition-the-most-powerful-machine",
+        "snippet": "Is a Turing Machine \"by definition\" the most powerful machine? I agree that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "69197",
+        "title": "Difference between Turing machine and Universal Turing machine",
+        "url": "https://cs.stackexchange.com/questions/69197/difference-between-turing-machine-and-universal-turing-machine",
+        "snippet": "Difference between Turing machine and Universal Turing machine I've read what a Turing ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9341",
+        "title": "Practical importance of Turing machines?",
+        "url": "https://cs.stackexchange.com/questions/9341/practical-importance-of-turing-machines",
+        "snippet": "Practical importance of Turing machines? I am an electrical engineer, and only had one ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "44305",
+        "title": "Why are functional languages Turing complete?",
+        "url": "https://cs.stackexchange.com/questions/44305/why-are-functional-languages-turing-complete",
+        "snippet": "Why are functional languages Turing complete? Perhaps my limited understanding of the subject is incorrect, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41854",
+        "title": "How can a universal Turing machine simulate \"bigger\" ones?",
+        "url": "https://cs.stackexchange.com/questions/41854/how-can-a-universal-turing-machine-simulate-bigger-ones",
+        "snippet": "How can a universal Turing machine simulate \"bigger\" ones? I'm trying to find the answers ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9349",
+        "title": "Is it possible to decide if a given algorithm is asymptotically optimal?",
+        "url": "https://cs.stackexchange.com/questions/9349/is-it-possible-to-decide-if-a-given-algorithm-is-asymptotically-optimal",
+        "snippet": "... Is there an algorithm for the following problem: Given a Turing machine $M_1$ that decides a language $L$, Is there a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "23162",
+        "title": "Quantum Computing and Turing Machines: Are Turing Machines still an Accurate Measure?",
+        "url": "https://cs.stackexchange.com/questions/23162/quantum-computing-and-turing-machines-are-turing-machines-still-an-accurate-mea",
+        "snippet": "Quantum Computing and Turing Machines: Are Turing Machines still an Accurate Measure? In class ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "58170",
+        "title": "Can Quantum Computing solve Problems not even a Turing Machine can solve?",
+        "url": "https://cs.stackexchange.com/questions/58170/can-quantum-computing-solve-problems-not-even-a-turing-machine-can-solve",
+        "snippet": "Can Quantum Computing solve Problems not even a Turing Machine can solve? In his book \"The Fabric of Reality\", ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6504",
+        "title": "How can I convert the Turing machine the recognizes language $L$ into an unrestricted grammar?",
+        "url": "https://cs.stackexchange.com/questions/6504/how-can-i-convert-the-turing-machine-the-recognizes-language-l-into-an-unrestr",
+        "snippet": "How can I convert the Turing machine the recognizes language $L$ into an unrestricted grammar? According ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "66919",
+        "title": "Mathematical conjectures equivalent to the halting of a Turing machine",
+        "url": "https://cs.stackexchange.com/questions/66919/mathematical-conjectures-equivalent-to-the-halting-of-a-turing-machine",
+        "snippet": "Mathematical conjectures equivalent to the halting of a Turing machine This question is about whether every mathematical theorem can ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "22418",
+        "title": "What is the difference between RAM and TM?",
+        "url": "https://cs.stackexchange.com/questions/22418/what-is-the-difference-between-ram-and-tm",
+        "snippet": "... algorithm analysis, we assume a generic one processor Random Access Machine (RAM). As far as I know, the RAM machine is ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "\"turing machine\"",
+    "candidates": [
+      {
+        "doc_id": "71473",
+        "title": "What does being Turing complete mean?",
+        "url": "https://cs.stackexchange.com/questions/71473/what-does-being-turing-complete-mean",
+        "snippet": "What does being Turing complete mean? I see that most definitions of what it ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "160160",
+        "title": "Does the Turing test have anything to do with Turing completeness or Turing machines?",
+        "url": "https://cs.stackexchange.com/questions/160160/does-the-turing-test-have-anything-to-do-with-turing-completeness-or-turing-mach",
+        "snippet": "Does the Turing test have anything to do with Turing completeness or Turing ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "55489",
+        "title": "Theoretical machines which are more powerful than Turing machines",
+        "url": "https://cs.stackexchange.com/questions/55489/theoretical-machines-which-are-more-powerful-than-turing-machines",
+        "snippet": "Theoretical machines which are more powerful than Turing machines Are there any ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "66746",
+        "title": "Is a Turing Machine \"by definition\" the most powerful machine?",
+        "url": "https://cs.stackexchange.com/questions/66746/is-a-turing-machine-by-definition-the-most-powerful-machine",
+        "snippet": "Is a Turing Machine \"by definition\" the most powerful machine? I agree that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "69197",
+        "title": "Difference between Turing machine and Universal Turing machine",
+        "url": "https://cs.stackexchange.com/questions/69197/difference-between-turing-machine-and-universal-turing-machine",
+        "snippet": "Difference between Turing machine and Universal Turing machine I've read what a Turing ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9341",
+        "title": "Practical importance of Turing machines?",
+        "url": "https://cs.stackexchange.com/questions/9341/practical-importance-of-turing-machines",
+        "snippet": "Practical importance of Turing machines? I am an electrical engineer, and only had one ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "44305",
+        "title": "Why are functional languages Turing complete?",
+        "url": "https://cs.stackexchange.com/questions/44305/why-are-functional-languages-turing-complete",
+        "snippet": "Why are functional languages Turing complete? Perhaps my limited understanding of the subject is incorrect, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41854",
+        "title": "How can a universal Turing machine simulate \"bigger\" ones?",
+        "url": "https://cs.stackexchange.com/questions/41854/how-can-a-universal-turing-machine-simulate-bigger-ones",
+        "snippet": "How can a universal Turing machine simulate \"bigger\" ones? I'm trying to find the answers ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "9349",
+        "title": "Is it possible to decide if a given algorithm is asymptotically optimal?",
+        "url": "https://cs.stackexchange.com/questions/9349/is-it-possible-to-decide-if-a-given-algorithm-is-asymptotically-optimal",
+        "snippet": "... Is there an algorithm for the following problem: Given a Turing machine $M_1$ that decides a language $L$, Is there a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "23162",
+        "title": "Quantum Computing and Turing Machines: Are Turing Machines still an Accurate Measure?",
+        "url": "https://cs.stackexchange.com/questions/23162/quantum-computing-and-turing-machines-are-turing-machines-still-an-accurate-mea",
+        "snippet": "Quantum Computing and Turing Machines: Are Turing Machines still an Accurate Measure? In class ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "58170",
+        "title": "Can Quantum Computing solve Problems not even a Turing Machine can solve?",
+        "url": "https://cs.stackexchange.com/questions/58170/can-quantum-computing-solve-problems-not-even-a-turing-machine-can-solve",
+        "snippet": "Can Quantum Computing solve Problems not even a Turing Machine can solve? In his book \"The Fabric of Reality\", ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6504",
+        "title": "How can I convert the Turing machine the recognizes language $L$ into an unrestricted grammar?",
+        "url": "https://cs.stackexchange.com/questions/6504/how-can-i-convert-the-turing-machine-the-recognizes-language-l-into-an-unrestr",
+        "snippet": "How can I convert the Turing machine the recognizes language $L$ into an unrestricted grammar? According ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "66919",
+        "title": "Mathematical conjectures equivalent to the halting of a Turing machine",
+        "url": "https://cs.stackexchange.com/questions/66919/mathematical-conjectures-equivalent-to-the-halting-of-a-turing-machine",
+        "snippet": "Mathematical conjectures equivalent to the halting of a Turing machine This question is about whether every mathematical theorem can ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "22418",
+        "title": "What is the difference between RAM and TM?",
+        "url": "https://cs.stackexchange.com/questions/22418/what-is-the-difference-between-ram-and-tm",
+        "snippet": "... algorithm analysis, we assume a generic one processor Random Access Machine (RAM). As far as I know, the RAM machine is ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "\"dynamic programming\"",
+    "candidates": [
+      {
+        "doc_id": "2057",
+        "title": "When can I use dynamic programming to reduce the time complexity of my recursive algorithm?",
+        "url": "https://cs.stackexchange.com/questions/2057/when-can-i-use-dynamic-programming-to-reduce-the-time-complexity-of-my-recursive",
+        "snippet": "When can I use dynamic programming to reduce the time complexity of my recursive algorithm? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "47216",
+        "title": "What is dynamic programming about?",
+        "url": "https://cs.stackexchange.com/questions/47216/what-is-dynamic-programming-about",
+        "snippet": "What is dynamic programming about? Sorry in advance if this question sounds dumb... ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "17871",
+        "title": "What is \"dynamic\" about dynamic programming?",
+        "url": "https://cs.stackexchange.com/questions/17871/what-is-dynamic-about-dynamic-programming",
+        "snippet": "What is \"dynamic\" about dynamic programming? One of my seniors had a job ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "645",
+        "title": "Deciding on Sub-Problems for Dynamic Programming",
+        "url": "https://cs.stackexchange.com/questions/645/deciding-on-sub-problems-for-dynamic-programming",
+        "snippet": "Deciding on Sub-Problems for Dynamic Programming I have used the technique of dynamic programming multiple ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "23599",
+        "title": "How is Dynamic programming different from Brute force",
+        "url": "https://cs.stackexchange.com/questions/23599/how-is-dynamic-programming-different-from-brute-force",
+        "snippet": "How is Dynamic programming different from Brute force I was reading up on ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "909",
+        "title": "Knapsack problem -- NP-complete despite dynamic programming solution?",
+        "url": "https://cs.stackexchange.com/questions/909/knapsack-problem-np-complete-despite-dynamic-programming-solution",
+        "snippet": "Knapsack problem -- NP-complete despite dynamic programming solution? Knapsack problems are easily solved by dynamic programming. ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "196",
+        "title": "A Case Distinction on Dynamic Programming: Example Needed!",
+        "url": "https://cs.stackexchange.com/questions/196/a-case-distinction-on-dynamic-programming-example-needed",
+        "snippet": "A Case Distinction on Dynamic Programming: Example Needed! I have been working on dynamic programming ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "99513",
+        "title": "Dynamic Programming vs Memoization",
+        "url": "https://cs.stackexchange.com/questions/99513/dynamic-programming-vs-memoization",
+        "snippet": "Dynamic Programming vs Memoization I am having trouble to understand dynamic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "33914",
+        "title": "What is a naive method?",
+        "url": "https://cs.stackexchange.com/questions/33914/what-is-a-naive-method",
+        "snippet": "What is a naive method? I was researching dynamic programming and read the following: Often when using a more ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52763",
+        "title": "Why is the dynamic programming algorithm of the knapsack problem not polynomial?",
+        "url": "https://cs.stackexchange.com/questions/52763/why-is-the-dynamic-programming-algorithm-of-the-knapsack-problem-not-polynomial",
+        "snippet": "Why is the dynamic programming algorithm of the knapsack problem not polynomial? The dynamic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41519",
+        "title": "Efficient algorithm for this optimization problem? Dynamic programming?",
+        "url": "https://cs.stackexchange.com/questions/41519/efficient-algorithm-for-this-optimization-problem-dynamic-programming",
+        "snippet": "Efficient algorithm for this optimization problem? Dynamic programming? I've created a diagram that depicts what I'm trying ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "\"binary search tree\"",
+    "candidates": [
+      {
+        "doc_id": "1739",
+        "title": "Hashing using search trees instead of lists",
+        "url": "https://cs.stackexchange.com/questions/1739/hashing-using-search-trees-instead-of-lists",
+        "snippet": "Hashing using search trees instead of lists I am struggling with hashing and ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "74163",
+        "title": "What is \"rank\" in a binary search tree and how can it be useful?",
+        "url": "https://cs.stackexchange.com/questions/74163/what-is-rank-in-a-binary-search-tree-and-how-can-it-be-useful",
+        "snippet": "What is \"rank\" in a binary search tree and how can it be useful? I am ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6342",
+        "title": "Proof that a randomly built binary search tree has logarithmic height",
+        "url": "https://cs.stackexchange.com/questions/6342/proof-that-a-randomly-built-binary-search-tree-has-logarithmic-height",
+        "snippet": "Proof that a randomly built binary search tree has logarithmic height How do you prove that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "105",
+        "title": "Algorithm to test whether a binary tree is a search tree and count complete branches",
+        "url": "https://cs.stackexchange.com/questions/105/algorithm-to-test-whether-a-binary-tree-is-a-search-tree-and-count-complete-bran",
+        "snippet": "Algorithm to test whether a binary tree is a search tree and count complete branches I ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "270",
+        "title": "Hash tables versus binary trees",
+        "url": "https://cs.stackexchange.com/questions/270/hash-tables-versus-binary-trees",
+        "snippet": "Hash tables versus binary trees When implementing a dictionary ('I want to look up ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19518",
+        "title": "Which data structure to use for accessing min/max in constant-time?",
+        "url": "https://cs.stackexchange.com/questions/19518/which-data-structure-to-use-for-accessing-min-max-in-constant-time",
+        "snippet": "... allows insertion and deletion in time $\\Theta(\\log n)$ are balanced binary search trees . Their memory overhead is reasonable (in case ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "342",
+        "title": "Not all Red-Black trees are balanced?",
+        "url": "https://cs.stackexchange.com/questions/342/not-all-red-black-trees-are-balanced",
+        "snippet": "Not all Red-Black trees are balanced? Intuitively, \"balanced trees\" should be trees where left ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "559",
+        "title": "Creating a Self Ordering Binary Tree",
+        "url": "https://cs.stackexchange.com/questions/559/creating-a-self-ordering-binary-tree",
+        "snippet": "Creating a Self Ordering Binary Tree I have an assignment where I need to make ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "654",
+        "title": "Logarithmic vs double logarithmic time complexity",
+        "url": "https://cs.stackexchange.com/questions/654/logarithmic-vs-double-logarithmic-time-complexity",
+        "snippet": "... the case when one use for instance van Emde Boas trees instead of more conventional binary search tree implementations. But for ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "48874",
+        "title": "Imagine a red-black tree. Is there always a sequence of insertions and deletions that creates it?",
+        "url": "https://cs.stackexchange.com/questions/48874/imagine-a-red-black-tree-is-there-always-a-sequence-of-insertions-and-deletions",
+        "snippet": "Imagine a red-black tree. Is there always a sequence of insertions and deletions that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "11572",
+        "title": "Data Structure for Set Intersection?",
+        "url": "https://cs.stackexchange.com/questions/11572/data-structure-for-set-intersection",
+        "snippet": "... easily turn any data structure for a collection ( e.g. binary search trees, etc. ) into one where you can have ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "sorting algorithm complexity",
+    "candidates": [
+      {
+        "doc_id": "13106",
+        "title": "Why is selection sort faster than bubble sort?",
+        "url": "https://cs.stackexchange.com/questions/13106/why-is-selection-sort-faster-than-bubble-sort",
+        "snippet": "Why is selection sort faster than bubble sort? It is written on Wikipedia that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "18536",
+        "title": "What is a the fastest sorting algorithm for an array of integers?",
+        "url": "https://cs.stackexchange.com/questions/18536/what-is-a-the-fastest-sorting-algorithm-for-an-array-of-integers",
+        "snippet": "What is a the fastest sorting algorithm for an array of integers? I have come across ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "44539",
+        "title": "Is there no sorting algorithm with all specific desired properties?",
+        "url": "https://cs.stackexchange.com/questions/44539/is-there-no-sorting-algorithm-with-all-specific-desired-properties",
+        "snippet": "Is there no sorting algorithm with all specific desired properties? On the Sorting Algorithms ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "42044",
+        "title": "Difference between time complexity and computational complexity",
+        "url": "https://cs.stackexchange.com/questions/42044/difference-between-time-complexity-and-computational-complexity",
+        "snippet": "Difference between time complexity and computational complexity For measuring the complexity of an algorithm, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "86628",
+        "title": "Why do we need so many sorting algorithms?",
+        "url": "https://cs.stackexchange.com/questions/86628/why-do-we-need-so-many-sorting-algorithms",
+        "snippet": "Why do we need so many sorting algorithms? We have some best sorting methods like quick sort, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "5030",
+        "title": "Why is Radix Sort $O(n)$?",
+        "url": "https://cs.stackexchange.com/questions/5030/why-is-radix-sort-on",
+        "snippet": "Why is Radix Sort $O(n)$? In radix sort we first sort by least significant ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "35994",
+        "title": "Why does Randomized Quicksort have O(n log n) worst-case runtime cost",
+        "url": "https://cs.stackexchange.com/questions/35994/why-does-randomized-quicksort-have-on-log-n-worst-case-runtime-cost",
+        "snippet": "... Quicksort have O(n log n) worst-case runtime cost Randomized Quick Sort is an extension of Quick Sort in which the pivot ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "51462",
+        "title": "Deterministic linear time algorithm to check if one array is a sorted version of the other",
+        "url": "https://cs.stackexchange.com/questions/51462/deterministic-linear-time-algorithm-to-check-if-one-array-is-a-sorted-version-of",
+        "snippet": "Deterministic linear time algorithm to check if one array is a sorted version of ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19013",
+        "title": "Is transitivity required for a sorting algorithm",
+        "url": "https://cs.stackexchange.com/questions/19013/is-transitivity-required-for-a-sorting-algorithm",
+        "snippet": "Is transitivity required for a sorting algorithm Is it possible to use a sorting algorithm with ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "63931",
+        "title": "What is the advantage of heaps over sorted arrays?",
+        "url": "https://cs.stackexchange.com/questions/63931/what-is-the-advantage-of-heaps-over-sorted-arrays",
+        "snippet": "What is the advantage of heaps over sorted arrays? I'm fairly new to heaps and am trying to ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "122010",
+        "title": "Why do we use the number of compares to measure the time complexity when compare is quite cheap?",
+        "url": "https://cs.stackexchange.com/questions/122010/why-do-we-use-the-number-of-compares-to-measure-the-time-complexity-when-compare",
+        "snippet": "... we use the number of compares to measure the time complexity when compare is quite cheap? I think one reason a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2336",
+        "title": "Sorting algorithms which accept a random comparator",
+        "url": "https://cs.stackexchange.com/questions/2336/sorting-algorithms-which-accept-a-random-comparator",
+        "snippet": "Sorting algorithms which accept a random comparator Generic sorting algorithms generally ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "28570",
+        "title": "Complexity of Sorting Integers on a Multitape Turing Machine",
+        "url": "https://cs.stackexchange.com/questions/28570/complexity-of-sorting-integers-on-a-multitape-turing-machine",
+        "snippet": "Complexity of Sorting Integers on a Multitape Turing Machine How expensive ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52763",
+        "title": "Why is the dynamic programming algorithm of the knapsack problem not polynomial?",
+        "url": "https://cs.stackexchange.com/questions/52763/why-is-the-dynamic-programming-algorithm-of-the-knapsack-problem-not-polynomial",
+        "snippet": "Why is the dynamic programming algorithm of the knapsack problem not polynomial? The dynamic programming algorithm ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12853",
+        "title": "Heap - Give an $O(n \\lg k)$ time algorithm to merge $k$ sorted lists into one sorted list",
+        "url": "https://cs.stackexchange.com/questions/12853/heap-give-an-on-lg-k-time-algorithm-to-merge-k-sorted-lists-into-one-so",
+        "snippet": "Heap - Give an $O(n \\lg k)$ time algorithm to merge $k$ sorted lists into one sorted list Most ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "artificial neural network",
+    "candidates": [
+      {
+        "doc_id": "47474",
+        "title": "Evolving artificial neural networks for solving NP problems",
+        "url": "https://cs.stackexchange.com/questions/47474/evolving-artificial-neural-networks-for-solving-np-problems",
+        "snippet": "Evolving artificial neural networks for solving NP problems I've recently read a ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2049",
+        "title": "How many layers should a neural network have?",
+        "url": "https://cs.stackexchange.com/questions/2049/how-many-layers-should-a-neural-network-have",
+        "snippet": "How many layers should a neural network have? Are there any advantages of having more than ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "53521",
+        "title": "what is difference between multilayer perceptron and multilayer neural network?",
+        "url": "https://cs.stackexchange.com/questions/53521/what-is-difference-between-multilayer-perceptron-and-multilayer-neural-network",
+        "snippet": "what is difference between multilayer perceptron and multilayer neural network? When do we say that a artificial neural network ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "16545",
+        "title": "What is the difference between a Neural Network, a Deep Learning System and a Deep Belief Network?",
+        "url": "https://cs.stackexchange.com/questions/16545/what-is-the-difference-between-a-neural-network-a-deep-learning-system-and-a-de",
+        "snippet": "What is the difference between a Neural Network, a Deep Learning System and a Deep Belief Network? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "14634",
+        "title": "How to encode date as input in neural network?",
+        "url": "https://cs.stackexchange.com/questions/14634/how-to-encode-date-as-input-in-neural-network",
+        "snippet": "How to encode date as input in neural network? I am using neural networks to predict a time ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2508",
+        "title": "Could an artificial neural network algorithm be expressed in terms of map-reduce operations?",
+        "url": "https://cs.stackexchange.com/questions/2508/could-an-artificial-neural-network-algorithm-be-expressed-in-terms-of-map-reduce",
+        "snippet": "Could an artificial neural network algorithm be expressed in terms of map-reduce operations? ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2353",
+        "title": "Is computational power of Neural networks related to the activation function",
+        "url": "https://cs.stackexchange.com/questions/2353/is-computational-power-of-neural-networks-related-to-the-activation-function",
+        "snippet": "Is computational power of Neural networks related to the activation function It is proven that ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "45281",
+        "title": "Should activation function be monotonic in neural networks?",
+        "url": "https://cs.stackexchange.com/questions/45281/should-activation-function-be-monotonic-in-neural-networks",
+        "snippet": "Should activation function be monotonic in neural networks? A lot of activation functions in neural networks (sigmoid, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "455",
+        "title": "Why do neural networks seem to perform better with restrictions placed on their topology?",
+        "url": "https://cs.stackexchange.com/questions/455/why-do-neural-networks-seem-to-perform-better-with-restrictions-placed-on-their",
+        "snippet": "Why do neural networks seem to perform better with restrictions placed on their ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "44748",
+        "title": "How do I tell if a comparison network sorts?",
+        "url": "https://cs.stackexchange.com/questions/44748/how-do-i-tell-if-a-comparison-network-sorts",
+        "snippet": "How do I tell if a comparison network sorts? I am presented with a comparison network. How can ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "21970",
+        "title": "How to use Artificial Intelligence in Computer Chess",
+        "url": "https://cs.stackexchange.com/questions/21970/how-to-use-artificial-intelligence-in-computer-chess",
+        "snippet": "How to use Artificial Intelligence in Computer Chess In some (historical) papers, chess has ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "79241",
+        "title": "What is Temperature in LSTM (and neural networks generally)?",
+        "url": "https://cs.stackexchange.com/questions/79241/what-is-temperature-in-lstm-and-neural-networks-generally",
+        "snippet": "What is Temperature in LSTM (and neural networks generally)? One of the hyperparameters for LSTM networks is ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "context free grammar",
+    "candidates": [
+      {
+        "doc_id": "68231",
+        "title": "What's really meant by context-free in the term context-free grammar?",
+        "url": "https://cs.stackexchange.com/questions/68231/whats-really-meant-by-context-free-in-the-term-context-free-grammar",
+        "snippet": "What's really meant by context-free in the term context-free grammar? I have been studying compilers ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "42988",
+        "title": "What does \"context\" in \"context-free grammar\" refer to?",
+        "url": "https://cs.stackexchange.com/questions/42988/what-does-context-in-context-free-grammar-refer-to",
+        "snippet": "What does \"context\" in \"context-free grammar\" refer to? There are lots of definitions ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "52507",
+        "title": "Is it decidable whether a given context free grammar generates an infinite number of strings?",
+        "url": "https://cs.stackexchange.com/questions/52507/is-it-decidable-whether-a-given-context-free-grammar-generates-an-infinite-numbe",
+        "snippet": "Is it decidable whether a given context free grammar generates an infinite number of strings? Is the ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "140078",
+        "title": "Are modern programming languages context-free?",
+        "url": "https://cs.stackexchange.com/questions/140078/are-modern-programming-languages-context-free",
+        "snippet": "Are modern programming languages context-free? Which language class are today's modern programming languages like Java, ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "57377",
+        "title": "Is language equality for linear context-free grammars decidable?",
+        "url": "https://cs.stackexchange.com/questions/57377/is-language-equality-for-linear-context-free-grammars-decidable",
+        "snippet": "Is language equality for linear context-free grammars decidable? Let's consider two context-free grammars $G_1$ and $G_2$ ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "18524",
+        "title": "How to prove that a language is context-free?",
+        "url": "https://cs.stackexchange.com/questions/18524/how-to-prove-that-a-language-is-context-free",
+        "snippet": "How to prove that a language is context-free? There are many techniques to prove that a language is ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "265",
+        "title": "How to prove that a language is not context-free?",
+        "url": "https://cs.stackexchange.com/questions/265/how-to-prove-that-a-language-is-not-context-free",
+        "snippet": "How to prove that a language is not context-free? We learned about the class of context-free languages $\\mathrm{CFL}$. It ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "122045",
+        "title": "Representing \"but not\" in formal grammar",
+        "url": "https://cs.stackexchange.com/questions/122045/representing-but-not-in-formal-grammar",
+        "snippet": "Representing \"but not\" in formal grammar I just came across the following grammar definition: CommentChar :: ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "4888",
+        "title": "Is there any way to distinguish between LL(k) and LR(k) grammar?",
+        "url": "https://cs.stackexchange.com/questions/4888/is-there-any-way-to-distinguish-between-llk-and-lrk-grammar",
+        "snippet": "Is there any way to distinguish between LL(k) and LR(k) grammar? I am recently studying about Compilers designing. I came to ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "19266",
+        "title": "Examples of context-free languages with a non-context-free complements",
+        "url": "https://cs.stackexchange.com/questions/19266/examples-of-context-free-languages-with-a-non-context-free-complements",
+        "snippet": "Examples of context-free languages with a non-context-free complements Context-free languages are not closed ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "77989",
+        "title": "Is Python a context-free language?",
+        "url": "https://cs.stackexchange.com/questions/77989/is-python-a-context-free-language",
+        "snippet": "Is Python a context-free language? From Wikipedia: Off-side_rule#Implementation , there is a statement: ...This ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "69215",
+        "title": "Can there be 'dead states' in a context-free grammar?",
+        "url": "https://cs.stackexchange.com/questions/69215/can-there-be-dead-states-in-a-context-free-grammar",
+        "snippet": "Can there be 'dead states' in a context-free grammar? Can a context-free grammar include \"dead states\" from an ...",
+        "relevant": null
+      }
+    ]
+  },
+  {
+    "query": "finite state automaton",
+    "candidates": [
+      {
+        "doc_id": "120307",
+        "title": "Can a deterministic finite automaton ever go into an infinite loop?",
+        "url": "https://cs.stackexchange.com/questions/120307/can-a-deterministic-finite-automaton-ever-go-into-an-infinite-loop",
+        "snippet": "Can a deterministic finite automaton ever go into an infinite loop? As the title ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "3251",
+        "title": "How to show that a \"reversed\" regular language is regular",
+        "url": "https://cs.stackexchange.com/questions/3251/how-to-show-that-a-reversed-regular-language-is-regular",
+        "snippet": "... the following question: \"Regular languages are precisely those accepted by finite automata. Given this fact, show that if the language $L$ ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "13400",
+        "title": "Push Down Automatons \"guess\" - what does that mean?",
+        "url": "https://cs.stackexchange.com/questions/13400/push-down-automatons-guess-what-does-that-mean",
+        "snippet": "Push Down Automatons \"guess\" - what does that mean? I realize non-deterministic pushdown ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "85023",
+        "title": "Are there any non-finite automata?",
+        "url": "https://cs.stackexchange.com/questions/85023/are-there-any-non-finite-automata",
+        "snippet": "Are there any non-finite automata? In automata theory, we all read automata as finite ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6609",
+        "title": "Infinite Language vs. finite language",
+        "url": "https://cs.stackexchange.com/questions/6609/infinite-language-vs-finite-language",
+        "snippet": "Infinite Language vs. finite language I'm unclear about the use of the phrases \"infinite\" ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "41822",
+        "title": "Is it decidable whether a pushdown automaton recognizes a given regular language?",
+        "url": "https://cs.stackexchange.com/questions/41822/is-it-decidable-whether-a-pushdown-automaton-recognizes-a-given-regular-language",
+        "snippet": "Is it decidable whether a pushdown automaton recognizes a given regular language? The problem whether two pushdown ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "14",
+        "title": "What is the significance of context-sensitive (Type 1) languages?",
+        "url": "https://cs.stackexchange.com/questions/14/what-is-the-significance-of-context-sensitive-type-1-languages",
+        "snippet": "... Chomsky Hierarchy Type 3 languages can be recognised by a state machine with no external memory (i.e., a finite automaton), Type ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2557",
+        "title": "How to simulate backreferences, lookaheads, and lookbehinds in finite state automata?",
+        "url": "https://cs.stackexchange.com/questions/2557/how-to-simulate-backreferences-lookaheads-and-lookbehinds-in-finite-state-auto",
+        "snippet": "How to simulate backreferences, lookaheads, and lookbehinds in finite state automata? I created a simple regular expression lexer and ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "40911",
+        "title": "What is the relationship between Turing Machines with a finite tape and Finite State Automata?",
+        "url": "https://cs.stackexchange.com/questions/40911/what-is-the-relationship-between-turing-machines-with-a-finite-tape-and-finite-s",
+        "snippet": "What is the relationship between Turing Machines with a finite tape and Finite State Automata? I seem to recall from ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "6063",
+        "title": "How to prove that DFAs from NFAs can have exponential number of states?",
+        "url": "https://cs.stackexchange.com/questions/6063/how-to-prove-that-dfas-from-nfas-can-have-exponential-number-of-states",
+        "snippet": "... prove that DFAs from NFAs can have exponential number of states? All non-deterministic finite automata can be turned into equivalent deterministic ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "2201",
+        "title": "Optimal myopic maze solver",
+        "url": "https://cs.stackexchange.com/questions/2201/optimal-myopic-maze-solver",
+        "snippet": "... for any simple-connected maze and can be implemented by a finite transducer. Let our robot be represented by a transducer with ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "374",
+        "title": "Languages accepted by modified versions of finite automata",
+        "url": "https://cs.stackexchange.com/questions/374/languages-accepted-by-modified-versions-of-finite-automata",
+        "snippet": "Languages accepted by modified versions of finite automata A deterministic finite automaton (DFA) is a state machine ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12643",
+        "title": "Myhill-Nerode style characterization of CFL?",
+        "url": "https://cs.stackexchange.com/questions/12643/myhill-nerode-style-characterization-of-cfl",
+        "snippet": "... for every $w \\in \\Sigma^{*}$. The Nerode equivalence ${\\sim}_L$ has finitely many equivalence classes precisely when $L$ can be recognized by ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "12587",
+        "title": "In a DFA, does every state have a transition on every symbol of the alphabet?",
+        "url": "https://cs.stackexchange.com/questions/12587/in-a-dfa-does-every-state-have-a-transition-on-every-symbol-of-the-alphabet",
+        "snippet": "In a DFA, does every state have a transition on every symbol of the alphabet? If ...",
+        "relevant": null
+      },
+      {
+        "doc_id": "100206",
+        "title": "Why is there no permutation in Regexes? (Even if regular languages seem to be able to do this)",
+        "url": "https://cs.stackexchange.com/questions/100206/why-is-there-no-permutation-in-regexes-even-if-regular-languages-seem-to-be-ab",
+        "snippet": "... Another way to describe any regular languages (that have a finite number of letters within their alphabet) grammar are non-deterministic Automatons ...",
+        "relevant": null
+      }
+    ]
+  }
+]
